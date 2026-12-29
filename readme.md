@@ -2,7 +2,7 @@
 
 <!-- Header Banner aligned to the Builder Passport theme (Cutting-Mat Green #265c3d -> Cobalt Leather #36499c) -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:265c3d,100:36499c&height=210&section=header&text=Brann%20Alexi%20Ramones&fontSize=42&fontColor=f7f4eb&fontAlignY=38&desc=QA%20Engineer%20%C2%B7%20AI%20%26%20Full-Stack%20Developer%20%C2%B7%20PHL%20%C2%B7%202026&descAlignY=62&descSize=16&descColor=e5e7eb"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:265c3d,100:36499c&height=210&section=header&text=Brann%20Alexi%20Ramones&fontSize=42&fontColor=f7f4eb&fontAlignY=38&desc=QA%20Engineer%20%C2%B7%20AI%20and%20Full-Stack%20Developer%20%C2%B7%20PHL%20%C2%B7%202026&descAlignY=62&descSize=16&descColor=e5e7eb"
   alt="Brann Alexi Ramones — Builder Passport Header"
   width="100%"
 />
